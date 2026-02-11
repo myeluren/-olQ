@@ -1,44 +1,13 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>任务提醒工具</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <header>
-            <h1>📋 任务提醒工具</h1>
-        </header>
-
-        <div class="upload-section">
-            <input type="file" id="imageInput" accept="image/*" style="display: none;">
-            <button id="uploadBtn" class="btn-primary">上传截图</button>
-            <div id="error" class="error" style="display: none;"></div>
-        </div>
-
-        <div id="taskForm" class="task-form" style="display: none;">
-            <h3>填写任务信息</h3>
-            <img id="previewImage" class="preview-image" />
-            <input type="text" id="taskTitle" placeholder="任务标题" required />
-            <select id="taskStatus">
-                <option value="待发货">待发货</option>
-                <option value="商家已发货">商家已发货</option>
-                <option value="待创作">待创作</option>
-                <option value="已结束">已结束</option>
-            </select>
-            <input type="date" id="taskStartTime" placeholder="开始时间" required />
-            <input type="date" id="taskEndTime" placeholder="截止时间" required />
-            <div class="form-buttons">
-                <button id="submitTask" class="btn-primary">添加任务</button>
-                <button id="cancelTask" class="btn-secondary">取消</button>
-            </div>
-        </div>
-
-        <div id="taskList" class="task-list"></div>
-    </div>
-
-    <script src="script.js"></script>
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>任务提醒助手</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
